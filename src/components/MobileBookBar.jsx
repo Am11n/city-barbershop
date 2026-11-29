@@ -18,13 +18,13 @@ export default function MobileBookBar() {
 
     return (
         <div
-            className={`fixed inset-x-3 bottom-3 z-40 flex gap-2 rounded-full border border-white/10 bg-ink/80 p-1.5 shadow-2xl backdrop-blur-xl transition-all duration-500 sm:hidden ${show && !open ? 'translate-y-0 opacity-100' : 'pointer-events-none translate-y-24 opacity-0'
+            className={`fixed inset-x-3 bottom-3 z-40 flex gap-2 rounded-2xl border border-white/10 bg-coal p-1.5 transition-[opacity,transform] duration-300 sm:hidden ${show && !open ? 'translate-y-0 opacity-100' : 'pointer-events-none translate-y-24 opacity-0'
                 }`}
         >
-            <a href="tel:+4746865541" className="grid h-12 w-12 place-items-center rounded-full border border-white/10" aria-label={t('mobile.call')}>
+            <a href="tel:+4746865541" className="grid h-12 w-12 place-items-center rounded-xl border border-white/10" aria-label={t('mobile.call')}>
                 <Phone className="h-5 w-5" />
             </a>
-            <button onClick={openBooking} className="btn-primary flex-1 py-3">
+            <button onClick={openBooking} className="btn-primary flex-1 rounded-xl py-3">
                 {t('nav.book')}
             </button>
         </div>

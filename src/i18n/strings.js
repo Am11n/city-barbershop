@@ -13,7 +13,7 @@ export const strings = {
             title: 'Priser',
             lead: 'Trykk på en tjeneste for å booke. Du velger barber i neste steg.',
             popular: 'Mest booket', min: 'min', currency: 'kr', bestValue: 'Mest for pengene',
-            note: 'Ledige tider ser du når du booker.',
+            note: 'Ledige tider ser du når du booker',
         },
         gallery: {
             title: 'Fra stolen',
@@ -53,7 +53,7 @@ export const strings = {
             title: 'Prices',
             lead: 'Tap a service to book. You choose your barber in the next step.',
             popular: 'Most booked', min: 'min', currency: 'NOK', bestValue: 'Best value',
-            note: 'You see open slots when you book.',
+            note: 'You see open slots when you book',
         },
         gallery: {
             title: 'From the chair',

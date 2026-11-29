@@ -9,7 +9,8 @@ export default {
         steel: '#1d1d21',      // cards
         line: 'rgba(255,255,255,0.08)',
         bone: '#f4efe6',       // primary text (warm white)
-        mute: '#9a958c',       // secondary text
+        soft: '#cfc9bf',       // secondary text
+        mute: '#9a958c',       // muted text
         pole: '#e0262f',       // barber-pole red (from logo)
         'pole-dark': '#b81d25',
         navy: '#1f3a8a',       // barber-pole blue (from logo)

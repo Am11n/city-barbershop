@@ -28,13 +28,13 @@ export default function BookingDrawer() {
         <div className={`fixed inset-0 z-[60] ${open ? '' : 'pointer-events-none'}`} aria-hidden={!open}>
             <div
                 onClick={closeBooking}
-                className={`absolute inset-0 bg-black/60 backdrop-blur-sm transition-opacity duration-300 ${open ? 'opacity-100' : 'opacity-0'}`}
+                className={`absolute inset-0 bg-black/70 transition-opacity duration-300 ${open ? 'opacity-100' : 'opacity-0'}`}
             />
             <aside
                 role="dialog"
                 aria-modal="true"
                 aria-label={t('booking.drawerTitle')}
-                className={`absolute inset-y-0 right-0 flex w-full max-w-xl flex-col bg-coal shadow-2xl transition-transform duration-500 ease-[cubic-bezier(.2,.7,.2,1)] sm:inset-y-3 sm:right-3 sm:rounded-3xl sm:border sm:border-white/10 ${open ? 'translate-x-0' : 'translate-x-[110%]'
+                className={`absolute inset-y-0 right-0 flex w-full max-w-xl flex-col bg-coal shadow-2xl transition-transform duration-500 ease-[cubic-bezier(.2,.7,.2,1)] sm:inset-y-3 sm:right-3 sm:rounded-2xl sm:border sm:border-white/10 ${open ? 'translate-x-0' : 'translate-x-[110%]'
                     }`}
             >
                 <div className="flex items-center justify-between gap-3 px-5 py-4">
@@ -50,14 +50,14 @@ export default function BookingDrawer() {
                             href={BOOKING_URL}
                             target="_blank"
                             rel="noopener"
-                            className="grid h-10 w-10 place-items-center rounded-full text-mute hover:bg-white/5 hover:text-bone"
+                            className="grid h-10 w-10 place-items-center rounded-lg text-mute hover:bg-white/5 hover:text-bone"
                             aria-label={t('booking.openNewTab')}
                         >
                             <ExternalLink className="h-4 w-4" />
                         </a>
                         <button
                             onClick={closeBooking}
-                            className="grid h-10 w-10 place-items-center rounded-full border border-white/10 hover:bg-white/5"
+                            className="grid h-10 w-10 place-items-center rounded-lg border border-white/10 hover:bg-white/5"
                             aria-label={t('booking.close')}
                         >
                             <X className="h-5 w-5" />

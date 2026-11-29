@@ -30,10 +30,10 @@ export default function Team() {
                                     src={m.image}
                                     alt={`${m.name}, ${L(m.role)}`}
                                     loading="lazy"
-                                    className="h-full w-full object-cover grayscale transition-all duration-700 group-hover:scale-105 group-hover:grayscale-0"
+                                    className="h-full w-full object-cover"
                                 />
                             ) : (
-                                <div className="absolute inset-x-3 top-3 bottom-36 flex flex-col items-center justify-center gap-3 rounded-lg border border-dashed border-bone/20 text-bone/40">
+                                <div className="absolute inset-x-3 top-3 bottom-36 flex flex-col items-center justify-center gap-3 rounded-lg border border-dashed border-bone/20 text-mute">
                                     <Camera className="h-10 w-10" strokeWidth={1.25} aria-hidden="true" />
                                     <span className="text-sm">{t('team.photoSoon')}</span>
                                 </div>
@@ -42,13 +42,13 @@ export default function Team() {
                             <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-6">
                                 <div>
                                     <h3 className="font-display text-4xl uppercase">{m.name}</h3>
-                                    <p className="mt-1 text-sm text-bone/80">{L(m.role)}</p>
-                                    <p className="text-sm text-bone/55">{L(m.specialty)}</p>
+                                    <p className="mt-1 text-sm text-soft">{L(m.role)}</p>
+                                    <p className="text-sm text-mute">{L(m.specialty)}</p>
                                 </div>
                                 <button
                                     onClick={openBooking}
                                     aria-label={`${t('team.bookWith')} ${m.name}`}
-                                    className="shrink-0 rounded-full bg-bone px-4 py-2 text-sm font-semibold text-ink transition-colors hover:bg-pole hover:text-white"
+                                    className="shrink-0 rounded-lg bg-bone px-4 py-2 text-sm font-semibold text-ink transition-colors hover:bg-pole hover:text-white"
                                 >
                                     {t('nav.book')}
                                 </button>

@@ -6,13 +6,13 @@ import { useLang } from '../i18n/LanguageContext';
 function LangToggle({ className = '' }) {
     const { lang, setLang } = useLang();
     return (
-        <div className={`flex rounded-full border border-white/10 p-0.5 text-xs font-semibold ${className}`} role="group" aria-label="Language">
+        <div className={`flex rounded-lg border border-white/10 p-0.5 text-xs font-semibold ${className}`} role="group" aria-label="Language">
             {['no', 'en'].map((l) => (
                 <button
                     key={l}
                     onClick={() => setLang(l)}
                     aria-pressed={lang === l}
-                    className={`rounded-full px-2.5 py-1.5 uppercase transition-colors ${lang === l ? 'bg-bone text-ink' : 'text-bone/60 hover:text-bone'}`}
+                    className={`rounded-md px-2.5 py-1.5 uppercase transition-colors ${lang === l ? 'bg-bone text-ink' : 'text-mute hover:text-bone'}`}
                 >
                     {l}
                 </button>
@@ -45,8 +45,8 @@ export default function Header() {
     return (
         <header className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-5 sm:pt-4">
             <div
-                className={`mx-auto flex h-[68px] max-w-7xl items-center justify-between rounded-full border px-3 pl-1.5 transition-all duration-500 sm:h-[76px] sm:px-4 sm:pl-1.5 ${scrolled || isOpen
-                    ? 'border-white/10 bg-ink/75 shadow-2xl shadow-black/40 backdrop-blur-xl'
+                className={`mx-auto flex h-[68px] max-w-7xl items-center justify-between rounded-2xl border px-3 pl-1.5 transition-colors duration-300 sm:h-[76px] sm:px-4 sm:pl-1.5 ${scrolled || isOpen
+                    ? 'border-white/10 bg-coal'
                     : 'border-transparent bg-transparent'
                     }`}
             >
@@ -59,7 +59,7 @@ export default function Header() {
                         <a
                             key={item.href}
                             href={item.href}
-                            className="rounded-full px-4 py-2 text-sm font-medium text-bone/70 transition-colors hover:bg-white/5 hover:text-bone"
+                            className="rounded-lg px-4 py-2 text-sm font-medium text-soft transition-colors hover:bg-white/5 hover:text-bone"
                         >
                             {item.name}
                         </a>
@@ -71,7 +71,7 @@ export default function Header() {
                     <a
                         href="tel:+4746865541"
                         aria-label={t('nav.call')}
-                        className="hidden h-11 w-11 place-items-center rounded-full border border-white/10 text-bone/80 transition-colors hover:border-white/30 hover:text-bone md:grid"
+                        className="hidden h-11 w-11 place-items-center rounded-lg border border-white/10 text-soft transition-colors hover:border-white/25 hover:text-bone md:grid"
                     >
                         <Phone className="h-4 w-4" />
                     </a>
@@ -79,7 +79,7 @@ export default function Header() {
                         {t('nav.book')}
                     </button>
                     <button
-                        className="grid h-11 w-11 place-items-center rounded-full border border-white/10 lg:hidden"
+                        className="grid h-11 w-11 place-items-center rounded-lg border border-white/10 lg:hidden"
                         onClick={() => setIsOpen((v) => !v)}
                         aria-label={isOpen ? t('nav.menuClose') : t('nav.menuOpen')}
                         aria-expanded={isOpen}
@@ -91,7 +91,7 @@ export default function Header() {
 
             {/* Mobile menu */}
             <div
-                className={`mx-auto mt-2 max-w-7xl overflow-hidden rounded-3xl border border-white/10 bg-ink/90 backdrop-blur-xl transition-all duration-500 lg:hidden ${isOpen ? 'max-h-[32rem] opacity-100' : 'pointer-events-none max-h-0 opacity-0'
+                className={`mx-auto mt-2 max-w-7xl overflow-hidden rounded-2xl border border-white/10 bg-coal transition-[opacity,transform] duration-200 lg:hidden ${isOpen ? 'translate-y-0 opacity-100' : 'invisible pointer-events-none -translate-y-1 opacity-0'
                     }`}
             >
                 <nav className="flex flex-col p-3" aria-label="Mobile">
