@@ -62,13 +62,13 @@ export default function Reviews() {
                                 target="_blank"
                                 rel="noreferrer"
                                 aria-label={`${t('reviews.readOn')}: ${r.author}`}
-                                className="flex flex-col border-t border-white/20 pt-6"
+                                className="flex flex-col border-t border-white/10 pt-6"
                             >
                                 <div className="flex items-center justify-between">
                                     <Stars value={r.rating} />
                                     <span className="text-xs text-mute">{r.when}</span>
                                 </div>
-                                <blockquote className="mt-4 flex-1 text-bone/85 [display:-webkit-box] [-webkit-line-clamp:7] [-webkit-box-orient:vertical] overflow-hidden">
+                                <blockquote className="mt-4 flex-1 text-soft [display:-webkit-box] [-webkit-line-clamp:7] [-webkit-box-orient:vertical] overflow-hidden">
                                     “{r.text}”
                                 </blockquote>
                                 <div className="mt-5 flex items-center gap-3">

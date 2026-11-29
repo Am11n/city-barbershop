@@ -25,7 +25,7 @@ export default function Footer() {
                             rel="noreferrer"
                             aria-label={label}
                             title={label}
-                            className="grid h-10 w-10 place-items-center rounded-full border border-white/10 text-bone/70 transition-colors hover:border-white/30 hover:text-bone"
+                            className="grid h-10 w-10 place-items-center rounded-lg border border-white/10 text-soft transition-colors hover:border-white/25 hover:text-bone"
                         >
                             <Icon className="h-4 w-4" />
                         </a>

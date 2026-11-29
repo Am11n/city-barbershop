@@ -15,29 +15,29 @@ export default function Contact() {
                     <h2 className="font-display text-5xl uppercase leading-[0.9] sm:text-7xl">{t('contact.title')}</h2>
 
                     <div className="mt-10 grid gap-x-10 gap-y-8 sm:grid-cols-2">
-                        <div className="border-t border-white/20 pt-5">
+                        <div className="border-t border-white/10 pt-5">
                             <h3 className="text-sm text-mute">{t('contact.address')}</h3>
                             <p className="mt-2 text-lg font-semibold">Tollbugata 14</p>
-                            <p className="text-bone/60">3044 Drammen</p>
-                            <a href={google.mapsUrl} target="_blank" rel="noreferrer" className="mt-3 inline-flex items-center gap-1.5 text-sm text-bone/80 underline decoration-white/25 underline-offset-4 hover:text-bone">
+                            <p className="text-mute">3044 Drammen</p>
+                            <a href={google.mapsUrl} target="_blank" rel="noreferrer" className="mt-3 inline-flex items-center gap-1.5 text-sm text-soft underline decoration-white/25 underline-offset-4 hover:text-bone">
                                 <MapPin className="h-4 w-4" /> {t('contact.directions')}
                             </a>
                         </div>
-                        <div className="border-t border-white/20 pt-5">
+                        <div className="border-t border-white/10 pt-5">
                             <h3 className="text-sm text-mute">{t('contact.phone')}</h3>
                             <p className="mt-2 text-lg font-semibold">468 65 541</p>
-                            <p className="text-bone/60">{t('contact.phoneSub')}</p>
-                            <a href="tel:+4746865541" className="mt-3 inline-flex items-center gap-1.5 text-sm text-bone/80 underline decoration-white/25 underline-offset-4 hover:text-bone">
+                            <p className="text-mute">{t('contact.phoneSub')}</p>
+                            <a href="tel:+4746865541" className="mt-3 inline-flex items-center gap-1.5 text-sm text-soft underline decoration-white/25 underline-offset-4 hover:text-bone">
                                 <Phone className="h-4 w-4" /> {t('contact.callNow')}
                             </a>
                         </div>
-                        <div className="border-t border-white/20 pt-5 sm:col-span-2">
+                        <div className="border-t border-white/10 pt-5 sm:col-span-2">
                             <h3 className="text-sm text-mute">{t('contact.hours')}</h3>
                             <ul className="mt-2 divide-y divide-white/10">
                                 {hours.map((h) => {
                                     const isToday = h.days.includes(today);
                                     return (
-                                        <li key={h.day.no} className={`flex justify-between py-3 ${isToday ? 'font-semibold text-bone' : 'text-bone/60'}`}>
+                                        <li key={h.day.no} className={`flex justify-between py-3 ${isToday ? 'font-semibold text-bone' : 'text-mute'}`}>
                                             <span>{L(h.day)}{isToday && <span className="ml-2 text-xs text-pole">{t('contact.today')}</span>}</span>
                                             <span>{h.open != null ? `${fmtTime(h.open)} – ${fmtTime(h.close)}` : t('status.closed')}</span>
                                         </li>
@@ -45,9 +45,9 @@ export default function Contact() {
                                 })}
                             </ul>
                         </div>
-                        <div className="border-t border-white/20 pt-5 sm:col-span-2">
+                        <div className="border-t border-white/10 pt-5 sm:col-span-2">
                             <h3 className="text-sm text-mute">{t('contact.info')}</h3>
-                            <ul className="mt-2 space-y-2 text-bone/80">
+                            <ul className="mt-2 space-y-2 text-soft">
                                 {t('contact.infoItems').map((item) => (
                                     <li key={item}>{item}</li>
                                 ))}
@@ -66,7 +66,7 @@ export default function Contact() {
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-ink/85 via-transparent to-transparent" />
                         <figcaption className="absolute inset-x-0 bottom-0 p-6">
-                            <p className="text-sm text-bone/70">{t('contact.lookFor')}</p>
+                            <p className="text-sm text-soft">{t('contact.lookFor')}</p>
                             <p className="mt-1 font-display text-3xl uppercase">{t('contact.storefront')}</p>
                         </figcaption>
                     </figure>

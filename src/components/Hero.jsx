@@ -66,36 +66,39 @@ export default function Hero() {
                         onPause={() => video.setPlaying(false)}
                     />
                 )}
-                <div className="absolute inset-0 bg-ink/45" />
-                <div className="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-transparent" />
+                {/* Text sits bottom-left, so darken from that corner and keep the rest of the salon visible */}
+                <div className="absolute inset-0 bg-gradient-to-r from-ink/80 via-ink/35 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/20 to-transparent" />
+                {/* Keeps the nav readable over the bright shelves at the top */}
+                <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-ink/75 to-transparent" />
             </div>
 
             {video.enabled && (
                 <button
                     onClick={video.toggle}
                     aria-label={video.playing ? t('hero.pause') : t('hero.play')}
-                    className="absolute right-4 top-24 z-20 grid sm:top-auto h-11 w-11 place-items-center rounded-full border border-white/15 bg-ink/50 text-bone backdrop-blur transition-colors hover:bg-ink/80 sm:bottom-8 sm:right-8"
+                    className="absolute right-4 top-24 z-20 grid sm:top-auto h-11 w-11 place-items-center rounded-lg border border-white/10 bg-ink/60 text-bone transition-colors hover:bg-ink/90 sm:bottom-8 sm:right-8"
                 >
                     {video.playing ? <Pause className="h-4 w-4" /> : <Play className="h-4 w-4" />}
                 </button>
             )}
 
-            <div className="container-x flex flex-1 flex-col items-center justify-center pb-16 pt-32 text-center">
-                <div className="flex max-w-4xl flex-col items-center">
+            <div className="container-x flex flex-1 flex-col justify-end pb-20 pt-32 sm:pb-24">
+                <div className="max-w-2xl">
                     <h1 key={lang} className="font-display text-[15vw] uppercase leading-[0.9] tracking-tight sm:text-[9vw] lg:text-[7.5rem]">
                         City <span className="text-pole">Barbershop</span>
                     </h1>
 
-                    <div className="mt-8 flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
+                    <p className="mt-6 max-w-md text-base leading-relaxed text-soft sm:text-lg">
+                        {t('hero.lead')}
+                    </p>
+
+                    <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                         <button onClick={openBooking} className="btn-primary px-7 py-3.5 text-base">
                             {t('hero.cta')}
                         </button>
                         <a href="#tjenester" className="btn-ghost px-7 py-3.5 text-base">{t('hero.prices')}</a>
                     </div>
-
-                    <p className="mt-6 max-w-md text-base leading-relaxed text-bone/80 sm:text-lg">
-                        {t('hero.lead')}
-                    </p>
                 </div>
             </div>
         </section>

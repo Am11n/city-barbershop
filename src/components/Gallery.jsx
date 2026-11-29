@@ -18,16 +18,16 @@ export default function Gallery() {
             <div className="container-x flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
                 <div>
                     <h2 className="font-display text-5xl uppercase leading-[0.9] sm:text-7xl">{t('gallery.title')}</h2>
-                    <p className="mt-4 max-w-md text-bone/65">{t('gallery.lead')}</p>
+                    <p className="mt-4 max-w-md text-soft">{t('gallery.lead')}</p>
                 </div>
                 <div className="flex items-center gap-2">
                     <a href={instagramUrl} target="_blank" rel="noreferrer" className="btn-ghost px-5 py-3">
                         <Instagram className="h-4 w-4" /> {t('team.instagram')}
                     </a>
-                    <button onClick={() => scroll(-1)} aria-label={t('gallery.prev')} className="hidden h-12 w-12 place-items-center rounded-full border border-white/15 transition-colors hover:border-white/40 sm:grid">
+                    <button onClick={() => scroll(-1)} aria-label={t('gallery.prev')} className="hidden h-12 w-12 place-items-center rounded-lg border border-white/10 transition-colors hover:border-white/25 sm:grid">
                         <ArrowLeft className="h-5 w-5" />
                     </button>
-                    <button onClick={() => scroll(1)} aria-label={t('gallery.next')} className="hidden h-12 w-12 place-items-center rounded-full border border-white/15 transition-colors hover:border-white/40 sm:grid">
+                    <button onClick={() => scroll(1)} aria-label={t('gallery.next')} className="hidden h-12 w-12 place-items-center rounded-lg border border-white/10 transition-colors hover:border-white/25 sm:grid">
                         <ArrowRight className="h-5 w-5" />
                     </button>
                 </div>
