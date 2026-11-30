@@ -60,7 +60,7 @@ export default function BookingDrawer() {
                             className="grid h-10 w-10 place-items-center rounded-lg border border-white/10 hover:bg-white/5"
                             aria-label={t('booking.close')}
                         >
-                            <X className="h-5 w-5" />
+                            <X className="h-4 w-4" />
                         </button>
                     </div>
                 </div>

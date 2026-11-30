@@ -23,7 +23,7 @@ function ServiceRow({ s, onBook, t, L }) {
                 </span>
                 <span className="text-sm leading-relaxed text-mute">{L(s.description)}</span>
                 <span className="inline-flex items-start justify-end gap-1.5 pt-0.5 text-xs text-mute">
-                    <Clock className="h-3.5 w-3.5" /> {s.duration} {t('services.min')}
+                    <Clock className="h-4 w-4" /> {s.duration} {t('services.min')}
                 </span>
             </button>
         </li>
@@ -78,7 +78,7 @@ export default function Services() {
                                     <span className="font-display text-5xl tabular-nums">{combo.price}</span>
                                     <span className="ml-1 text-mute">{t('services.currency')}</span>
                                     <span className="mt-1 flex items-center gap-1.5 text-xs text-mute">
-                                        <Clock className="h-3.5 w-3.5" /> {combo.duration} {t('services.min')}
+                                        <Clock className="h-4 w-4" /> {combo.duration} {t('services.min')}
                                     </span>
                                 </span>
                             </span>

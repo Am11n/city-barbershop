@@ -25,10 +25,10 @@ export default function Gallery() {
                         <Instagram className="h-4 w-4" /> {t('team.instagram')}
                     </a>
                     <button onClick={() => scroll(-1)} aria-label={t('gallery.prev')} className="hidden h-12 w-12 place-items-center rounded-lg border border-white/10 transition-colors hover:border-white/25 sm:grid">
-                        <ArrowLeft className="h-5 w-5" />
+                        <ArrowLeft className="h-4 w-4" />
                     </button>
                     <button onClick={() => scroll(1)} aria-label={t('gallery.next')} className="hidden h-12 w-12 place-items-center rounded-lg border border-white/10 transition-colors hover:border-white/25 sm:grid">
-                        <ArrowRight className="h-5 w-5" />
+                        <ArrowRight className="h-4 w-4" />
                     </button>
                 </div>
             </div>

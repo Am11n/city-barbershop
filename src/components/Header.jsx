@@ -84,7 +84,7 @@ export default function Header() {
                         aria-label={isOpen ? t('nav.menuClose') : t('nav.menuOpen')}
                         aria-expanded={isOpen}
                     >
-                        {isOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+                        {isOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
                     </button>
                 </div>
             </div>
