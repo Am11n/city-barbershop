@@ -22,7 +22,7 @@ export default function MobileBookBar() {
                 }`}
         >
             <a href="tel:+4746865541" className="grid h-12 w-12 place-items-center rounded-xl border border-white/10" aria-label={t('mobile.call')}>
-                <Phone className="h-5 w-5" />
+                <Phone className="h-4 w-4" />
             </a>
             <button onClick={openBooking} className="btn-primary flex-1 rounded-xl py-3">
                 {t('nav.book')}
