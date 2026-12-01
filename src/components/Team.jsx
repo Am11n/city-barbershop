@@ -14,8 +14,8 @@ export default function Team() {
                     <div>
                         <h2 className="font-display text-5xl uppercase leading-[0.9] sm:text-7xl">{t('team.title')}</h2>
                     </div>
-                    <a href={instagramUrl} target="_blank" rel="noreferrer" className="btn-ghost self-start sm:self-auto">
-                        <Instagram className="h-4 w-4" /> {t('team.instagram')}
+                    <a href={instagramUrl} target="_blank" rel="noreferrer" className="btn-ghost group self-start sm:self-auto">
+                        <Instagram className="h-4 w-4 transition-colors group-hover:text-[#E4405F]" /> {t('team.instagram')}
                     </a>
                 </div>
 

@@ -21,8 +21,8 @@ export default function Gallery() {
                     <p className="mt-4 max-w-md text-soft">{t('gallery.lead')}</p>
                 </div>
                 <div className="flex items-center gap-2">
-                    <a href={instagramUrl} target="_blank" rel="noreferrer" className="btn-ghost px-5 py-3">
-                        <Instagram className="h-4 w-4" /> {t('team.instagram')}
+                    <a href={instagramUrl} target="_blank" rel="noreferrer" className="btn-ghost group px-5 py-3">
+                        <Instagram className="h-4 w-4 transition-colors group-hover:text-[#E4405F]" /> {t('team.instagram')}
                     </a>
                     <button onClick={() => scroll(-1)} aria-label={t('gallery.prev')} className="hidden h-12 w-12 place-items-center rounded-lg border border-white/10 transition-colors hover:border-white/25 sm:grid">
                         <ArrowLeft className="h-4 w-4" />
