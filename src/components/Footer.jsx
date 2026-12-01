@@ -1,9 +1,10 @@
 import { Facebook, Instagram } from 'lucide-react';
 import { facebookUrl, instagramUrl } from '../data/team';
 
+// Brand colour on hover so the icons read as Instagram and Facebook
 const social = [
-    { href: instagramUrl, label: 'City Barbershop på Instagram', Icon: Instagram },
-    { href: facebookUrl, label: 'City Barbershop på Facebook', Icon: Facebook },
+    { href: instagramUrl, label: 'City Barbershop på Instagram', Icon: Instagram, hover: 'hover:text-[#E4405F]' },
+    { href: facebookUrl, label: 'City Barbershop på Facebook', Icon: Facebook, hover: 'hover:text-[#1877F2]' },
 ];
 
 // Slim footer that continues the "Finn oss" section (same background).
@@ -17,7 +18,7 @@ export default function Footer() {
                 </div>
 
                 <div className="flex items-center gap-5">
-                    {social.map(({ href, label, Icon }) => (
+                    {social.map(({ href, label, Icon, hover }) => (
                         <a
                             key={href}
                             href={href}
@@ -25,7 +26,7 @@ export default function Footer() {
                             rel="noreferrer"
                             aria-label={label}
                             title={label}
-                            className="grid h-10 w-10 place-items-center rounded-lg border border-white/10 text-soft transition-colors hover:border-white/25 hover:text-bone"
+                            className={`grid h-10 w-10 place-items-center rounded-lg border border-white/10 text-soft transition-colors hover:border-white/25 ${hover}`}
                         >
                             <Icon className="h-4 w-4" />
                         </a>
