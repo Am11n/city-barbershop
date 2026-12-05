@@ -11,14 +11,14 @@ export default {
         bone: '#f4efe6',       // primary text (warm white)
         soft: '#cfc9bf',       // secondary text
         mute: '#9a958c',       // muted text
-        pole: '#e0262f',       // barber-pole red (from logo)
-        'pole-dark': '#b81d25',
+        pole: '#b08350',       // oak (replaces the old barber-pole red)
+        'pole-hover': '#c49766', // lighter oak, so dark text stays readable on hover
         navy: '#1f3a8a',       // barber-pole blue (from logo)
         // legacy aliases kept so nothing breaks
         primary: '#0b0b0c',
         secondary: '#141416',
-        accent: '#e0262f',
-        'accent-hover': '#b81d25',
+        accent: '#b08350',
+        'accent-hover': '#c49766',
         text: '#f4efe6',
         'text-muted': '#9a958c',
       },

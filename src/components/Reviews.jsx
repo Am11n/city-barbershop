@@ -75,7 +75,7 @@ export default function Reviews() {
                                     {r.photo ? (
                                         <img src={r.photo} alt="" referrerPolicy="no-referrer" className="h-9 w-9 rounded-full object-cover" />
                                     ) : (
-                                        <span className="grid h-9 w-9 place-items-center rounded-full bg-pole font-semibold">{r.author[0]}</span>
+                                        <span className="grid h-9 w-9 place-items-center rounded-full bg-pole font-semibold text-ink">{r.author[0]}</span>
                                     )}
                                     <span className="min-w-0 truncate font-semibold">{r.author}</span>
                                 </div>

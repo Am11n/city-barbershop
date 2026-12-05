@@ -13,7 +13,7 @@
   }
 
   ::selection {
-    @apply bg-pole text-white;
+    @apply bg-pole text-ink;
   }
 }
 
@@ -23,17 +23,17 @@
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-pole px-6 py-3.5 text-sm font-semibold text-white transition-[background-color,transform] hover:bg-pole-dark active:scale-[.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-bone/70 focus-visible:ring-offset-2 focus-visible:ring-offset-ink;
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-pole px-6 py-3.5 text-sm font-semibold text-ink transition-[background-color,transform] hover:bg-pole-hover active:scale-[.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-bone/70 focus-visible:ring-offset-2 focus-visible:ring-offset-ink;
   }
 
   .btn-ghost {
     @apply inline-flex items-center justify-center gap-2 rounded-lg border border-white/10 px-6 py-3.5 text-sm font-semibold text-bone transition-colors hover:border-white/25 hover:bg-white/5;
   }
 
-  /* Diagonal red / white / blue stripes, like the poles in the logo */
+  /* Diagonal oak / white / blue stripes, a wood take on the barber pole */
   .pole-stripes {
     background-image: repeating-linear-gradient(-45deg,
-        #e0262f 0 10px,
+        #b08350 0 10px,
         #f4efe6 10px 20px,
         #1f3a8a 20px 30px,
         #f4efe6 30px 40px);
