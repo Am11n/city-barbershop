@@ -68,7 +68,7 @@ export default function Services() {
                                 className="absolute inset-0 -z-10 h-full w-full object-cover"
                             />
                             <div className="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/70 to-ink/10" />
-                            <span className="self-start rounded bg-pole px-3 py-1 text-[10px] font-semibold uppercase tracking-widest text-white">
+                            <span className="self-start rounded bg-pole px-3 py-1 text-[10px] font-semibold uppercase tracking-widest text-ink">
                                 {t('services.bestValue')}
                             </span>
                             <h3 className="mt-4 font-display text-5xl uppercase leading-none">{L(combo.name)}</h3>

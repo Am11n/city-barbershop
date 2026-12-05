@@ -48,7 +48,7 @@ export default function Team() {
                                 <button
                                     onClick={openBooking}
                                     aria-label={`${t('team.bookWith')} ${m.name}`}
-                                    className="shrink-0 rounded-lg bg-bone px-4 py-2 text-sm font-semibold text-ink transition-colors hover:bg-pole hover:text-white"
+                                    className="shrink-0 rounded-lg bg-bone px-4 py-2 text-sm font-semibold text-ink transition-colors hover:bg-pole hover:text-ink"
                                 >
                                     {t('nav.book')}
                                 </button>
