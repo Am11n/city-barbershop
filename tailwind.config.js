@@ -4,9 +4,9 @@ export default {
   theme: {
     extend: {
       colors: {
-        ink: '#0b0b0c',        // page background
-        coal: '#141416',       // raised surface
-        steel: '#1d1d21',      // cards
+        ink: '#171513',        // page background (warm charcoal)
+        coal: '#211e1b',       // raised surface
+        steel: '#2a2622',      // cards
         line: 'rgba(255,255,255,0.08)',
         bone: '#f4efe6',       // primary text (warm white)
         soft: '#cfc9bf',       // secondary text
@@ -15,8 +15,8 @@ export default {
         'pole-hover': '#c49766', // lighter oak, so dark text stays readable on hover
         navy: '#1f3a8a',       // barber-pole blue (from logo)
         // legacy aliases kept so nothing breaks
-        primary: '#0b0b0c',
-        secondary: '#141416',
+        primary: '#171513',
+        secondary: '#211e1b',
         accent: '#b08350',
         'accent-hover': '#c49766',
         text: '#f4efe6',
