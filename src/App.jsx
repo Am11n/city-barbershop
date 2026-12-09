@@ -10,6 +10,7 @@ import SEO from './components/SEO';
 import BookingDrawer from './components/BookingDrawer';
 import MobileBookBar from './components/MobileBookBar';
 import ScrollPole from './components/ScrollPole';
+import RopeDivider from './components/RopeDivider';
 import { BookingProvider } from './context/BookingContext';
 import { LanguageProvider } from './i18n/LanguageContext';
 
@@ -22,9 +23,13 @@ function Page() {
       <main>
         <Hero />
         <Services />
+        <RopeDivider />
         <Team />
+        <RopeDivider />
         <Gallery />
+        <RopeDivider />
         <Reviews />
+        <RopeDivider />
         <Contact />
       </main>
       <Footer />

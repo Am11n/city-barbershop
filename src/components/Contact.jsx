@@ -9,7 +9,7 @@ export default function Contact() {
     useEffect(() => setToday(new Date().getDay()), []);
 
     return (
-        <section id="kontakt" className="bg-coal pb-16 pt-24 sm:pb-20 sm:pt-32">
+        <section id="kontakt" className="pb-16 pt-24 sm:pb-20 sm:pt-32">
             <div className="container-x grid gap-10 lg:grid-cols-2 lg:gap-16">
                 <div>
                     <h2 className="font-display text-5xl uppercase leading-[0.9] sm:text-7xl">{t('contact.title')}</h2>

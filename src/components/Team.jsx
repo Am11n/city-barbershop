@@ -8,7 +8,7 @@ export default function Team() {
     const { t, L } = useLang();
 
     return (
-        <section id="team" className="relative overflow-hidden bg-coal py-24 sm:py-32">
+        <section id="team" className="relative overflow-hidden py-24 sm:py-32">
             <div className="container-x">
                 <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
                     <div>
