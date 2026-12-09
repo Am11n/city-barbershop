@@ -40,6 +40,14 @@
     background-size: 56px 56px;
   }
 
+  /* Section divider: birch and oak twisted like a rope, light on top and shadow below */
+  .rope {
+    height: 10px;
+    background:
+      linear-gradient(to bottom, rgba(255,255,255,.22), transparent 45%, rgba(0,0,0,.35)),
+      repeating-linear-gradient(-55deg, #e2cfa9 0 7px, #b08350 7px 14px);
+  }
+
 }
 
 @media (prefers-reduced-motion: reduce) {

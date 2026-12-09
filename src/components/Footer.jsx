@@ -10,7 +10,7 @@ const social = [
 // Slim footer that continues the "Finn oss" section (same background).
 export default function Footer() {
     return (
-        <footer className="bg-coal pb-28 sm:pb-10">
+        <footer className="pb-28 sm:pb-10">
             <div className="container-x flex flex-col justify-between gap-6 border-t border-white/10 pt-8 text-sm text-mute sm:flex-row sm:items-center">
                 <div className="flex items-center gap-3">
                     <img src="/logo-256.webp" alt="" className="h-10 w-10 rounded-full object-cover" />
